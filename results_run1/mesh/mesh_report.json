@@ -1,0 +1,48 @@
+{
+  "photo": "cloth_photo.jpg",
+  "image_size": [
+    2576,
+    2576
+  ],
+  "seg": "sam",
+  "width_cm": 38.5,
+  "height_cm": 37.5,
+  "measured": "both sides",
+  "aspect": 1.0267,
+  "photo_aspect": 1.0329,
+  "aspect_diff_pct": 0.61,
+  "corners_relabelled": false,
+  "focal_px": 3233.4,
+  "focal_px_right_angles_only": null,
+  "focal_35mm": 38.4,
+  "corner_reproj_px": 25.24,
+  "side_angle_deg": 89.61,
+  "corners_px": [
+    [
+      341.6,
+      295.9
+    ],
+    [
+      2353.4,
+      254.2
+    ],
+    [
+      2426.2,
+      2235.2
+    ],
+    [
+      358.5,
+      2256.7
+    ]
+  ],
+  "texture_fill": 0.986,
+  "grid": [
+    20,
+    20
+  ],
+  "n_vertices": 400,
+  "n_faces": 722,
+  "spacing_m": 0.02,
+  "iou_mesh_vs_mask": 0.978,
+  "passed": true
+}
